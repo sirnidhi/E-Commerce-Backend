@@ -65,6 +65,14 @@ A comprehensive e-commerce backend built with Node.js, Express, and MongoDB feat
    npm start
    ```
 
+## 📚 Complete Documentation
+
+### **📋 Essential Guides**
+- **[📖 Project Description](PROJECT_DESCRIPTION.md)** - Complete project overview and technical details
+- **[🚀 Setup Instructions](SETUP_INSTRUCTIONS.md)** - Step-by-step installation and configuration guide
+- **[🔄 Development Workflow](WORKFLOW.md)** - Complete development and deployment workflow
+- **[📱 Postman Collection](POSTMAN_COLLECTION.md)** - Comprehensive API testing guide with request/response examples
+
 ## 📚 API Documentation
 
 ### Authentication Endpoints
